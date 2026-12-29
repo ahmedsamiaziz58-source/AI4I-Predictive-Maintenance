@@ -1,0 +1,11 @@
+case,expected,actual,score,version,match
+"valid, record 1087",class 1,class 0,0.009669,ai4i-xgb-1.0.0,False
+"valid, record 4729",class 1,class 1,0.999878,ai4i-xgb-1.0.0,True
+"valid, record 4032",class 1,class 1,0.87263,ai4i-xgb-1.0.0,True
+"valid, record 5917",class 0,class 0,0.004907,ai4i-xgb-1.0.0,True
+"valid, record 1109",class 0,class 0,0.000104,ai4i-xgb-1.0.0,True
+"valid, record 7387",class 0,class 0,0.000659,ai4i-xgb-1.0.0,True
+missing field,rejected by client,rejected by client: missing field: torque_nm,,,True
+unsupported Type,rejected by client,"rejected by client: unsupported type 'X', use L, M or H",,,True
+non-numeric value,rejected by client,rejected by client: speed_rpm is not a number: 'fast',,,True
+infinite value,rejected by client,rejected by client: air_temp_k is not finite: inf,,,True

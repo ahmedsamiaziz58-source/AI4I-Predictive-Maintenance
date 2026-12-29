@@ -1,0 +1,98 @@
+{
+  "model_version": "ai4i-xgb-1.0.0",
+  "selected_run": "weighted",
+  "threshold": 0.5,
+  "positive_class": "1 = machine failure",
+  "features": [
+    {
+      "raw": "Type",
+      "field": "type",
+      "unit": "L/M/H"
+    },
+    {
+      "raw": "Air temperature [K]",
+      "field": "air_temp_k",
+      "unit": "K"
+    },
+    {
+      "raw": "Process temperature [K]",
+      "field": "process_temp_k",
+      "unit": "K"
+    },
+    {
+      "raw": "Rotational speed [rpm]",
+      "field": "speed_rpm",
+      "unit": "rpm"
+    },
+    {
+      "raw": "Torque [Nm]",
+      "field": "torque_nm",
+      "unit": "Nm"
+    },
+    {
+      "raw": "Tool wear [min]",
+      "field": "tool_wear_min",
+      "unit": "min"
+    }
+  ],
+  "type_encoding": {
+    "L": 0,
+    "M": 1,
+    "H": 2
+  },
+  "hyperparameters": {
+    "objective": "binary:logistic",
+    "eval_metric": "aucpr",
+    "num_round": 150,
+    "max_depth": 5,
+    "eta": 0.15,
+    "subsample": 0.9,
+    "colsample_bytree": 0.9,
+    "seed": 214,
+    "scale_pos_weight": 5.34
+  },
+  "container": "sagemaker-xgboost:1.7-1",
+  "versions": {
+    "python": "3.10.20",
+    "xgboost_client": "1.7.6",
+    "sklearn": "1.3.2",
+    "pandas": "2.3.3",
+    "sagemaker": "2.189.0"
+  },
+  "dataset_sha256": "dc6630cd9b1f0f853922fad78a1b6436570d3f1ec863f1dd5c4340ac56bc8a8e",
+  "split": {
+    "seed": 214,
+    "sizes": {
+      "train": 7000,
+      "validation": 1500,
+      "test": 1500
+    }
+  },
+  "model_sha256": "90bd1611b06b713efc9a228044630b4d2ca355111d0bd6b6609077e4a5695dc0",
+  "model_bytes": 97343,
+  "training_instance": "ml.m4.xlarge",
+  "training_seconds": 134,
+  "validation": {
+    "majority baseline": {
+      "accuracy": 0.966,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "train seconds": null
+    },
+    "original": {
+      "accuracy": 0.9813,
+      "precision": 0.7805,
+      "recall": 0.6275,
+      "f1": 0.6957,
+      "train seconds": 125.0
+    },
+    "weighted": {
+      "accuracy": 0.98,
+      "precision": 0.7143,
+      "recall": 0.6863,
+      "f1": 0.7,
+      "train seconds": 134.0
+    }
+  }
+}

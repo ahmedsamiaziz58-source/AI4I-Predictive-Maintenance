@@ -1,0 +1,50 @@
+[
+ {
+  "type": "H",
+  "air_temp_k": 296.9,
+  "process_temp_k": 307.8,
+  "speed_rpm": 1549,
+  "torque_nm": 35.8,
+  "tool_wear_min": 206
+ },
+ {
+  "type": "L",
+  "air_temp_k": 303.4,
+  "process_temp_k": 311.8,
+  "speed_rpm": 1306,
+  "torque_nm": 61.0,
+  "tool_wear_min": 215
+ },
+ {
+  "type": "L",
+  "air_temp_k": 302.0,
+  "process_temp_k": 310.8,
+  "speed_rpm": 1383,
+  "torque_nm": 50.3,
+  "tool_wear_min": 231
+ },
+ {
+  "type": "L",
+  "air_temp_k": 300.6,
+  "process_temp_k": 310.2,
+  "speed_rpm": 1341,
+  "torque_nm": 52.6,
+  "tool_wear_min": 21
+ },
+ {
+  "type": "L",
+  "air_temp_k": 296.6,
+  "process_temp_k": 307.5,
+  "speed_rpm": 1557,
+  "torque_nm": 35.1,
+  "tool_wear_min": 60
+ },
+ {
+  "type": "H",
+  "air_temp_k": 299.8,
+  "process_temp_k": 310.6,
+  "speed_rpm": 1423,
+  "torque_nm": 44.6,
+  "tool_wear_min": 116
+ }
+]

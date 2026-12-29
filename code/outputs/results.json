@@ -1,0 +1,36 @@
+{
+  "test": {
+    "deployed model": {
+      "accuracy": 0.988,
+      "precision": 0.8511,
+      "recall": 0.7843,
+      "f1": 0.8163
+    },
+    "majority baseline": {
+      "accuracy": 0.966,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "confusion": {
+    "tn": 1442,
+    "fp": 7,
+    "fn": 11,
+    "tp": 40
+  },
+  "consistency": {
+    "same_class": 1500,
+    "records": 1500,
+    "max_score_diff": 0.0
+  },
+  "latency_ms": {
+    "requests": 30,
+    "median": 10.79081699992912,
+    "max": 16.229162999934488
+  },
+  "test_set_seconds": 0.11197900772094727,
+  "endpoint_instance": "ml.m4.xlarge",
+  "training_seconds": 134,
+  "model_bytes": 97343
+}
